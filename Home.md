@@ -5,7 +5,7 @@ A *very* simple Android application that encourages people to reduce, reuse and 
 The Philippines, being a country near the *typhoon belt*, is prone to tropical cyclones, or *bagyo* in Filipino terms. Typhoons most often reult in floods, which affect Filipinos in their day to day activites, destroy crops and properties, and in worst case scenarios, cause loss of lives. However, in the recent years, steady rain already prompts deep floods. 
 
 
-The government of the Philippines have taken numerous actions to prevent the problem of flooding. For example, in Cebu alone, the Department of Public Works and Highways (DPWH) has spent P516.4 million on drainage projects. These projects are deemed useless since waterways get immediately clogged by trash carried by the rain water.
+The government of the Philippines have taken numerous actions to prevent the problem of flooding. For example, in Cebu alone, the Department of Public Works and Highways (DPWH) has spent P516.4 million on drainage projects. These projects are deemed useless since waterways get immediately clogged by trash carried by the rain water. [Source](http://cebudailynews.inquirer.net/96991/96991]
 
 
 We, the Basurerawwr, think that it's time to help the Filipino people to educate themselves of the importance of proper waste disposal. There is a need for environmental awareness among the citizens so cooperation and responsibility may be achieved. It may be a small step, but every effort counts in helping our environment.
