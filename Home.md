@@ -87,11 +87,11 @@ When you click on the wrong answer (Non-biodegradable):
 
 When the player has played 5 times already, the game is now over:
 
-![alt text](http://i.imgur.com/2qeVXd2.jpg "Perfect!")
+![alt text](http://i.imgur.com/BzLSzd0.jpg "Perfect!")
 
 ---
 
-When you click the Mini-Game button of the main screen, it wil show the current schedule of Cebu City's garbage collection:
+When you click the Garbage Collection button of the main screen, it wil show the current schedule of Cebu City's garbage collection:
 
 
 ![alt text](http://i.imgur.com/2qeVXd2.jpg "Schedule and stuff")
