@@ -14,93 +14,60 @@ We, the Basurerawwr, think that it's time to help the Filipino people to educate
 #Requirements
 
 ### Running the Recyclopedia app on phone
-* Android 4.1 (Jelly Bean) [API Level 16] (https://developer.android.com/about/versions/android-4.1.html) and up
+* Android 4.1 (Jelly Bean)[API Level 16](https://developer.android.com/about/versions/android-4.1.html) and up
 
 ### Editing the Recyclopedia project
 * Android Studio
 * Microsoft Visual Studio
 * IntelliJ Idea
 * Eclipse (with ADT plugin)
-* More details [here] (http://alternativeto.net/software/android-studio/)
+* More details [here](http://alternativeto.net/software/android-studio/)
 
 
 ---
-#Installation
+# Installation
 
-* If you wish to download the APK, please do so [here](https://drive.google.com/file/d/0B_-QDCq6fD-kSVlBTzlhWXJhSWs/view?usp=sharing)
+* If you wish to download the APK, please do so [here](https://drive.google.com/file/d/0B_-QDCq6fD-kUG9wUFVzM2NYWTg/view?usp=sharing)
+
 
 * If you wish to contribute to the project, you may clone this repository and open it with Android Studio.
 
 ---
 
-#Wireframes
-Main screen of the app:
+# Wireframes
+**Main screen of the app**
 
-![alt text](http://i.imgur.com/JI8IYhJ.jpg "Main screen of the app")
+![alt text](http://i.imgur.com/knleGmf.png "Main screen of the app")
+
+**When you click on the Search button, you can look up a type of waste**
+
+![alt text](http://i.imgur.com/xaYxCib.png "Recyclopedia Screen 1")
+
+---
+
+**When you click on the Recyclopedia button**
+
+![alt text](http://i.imgur.com/LskV0VZ.png "Recyclopedia Screen 2")
 
 
-When you click on the Recyclopedia button:
+**When you click on a certain topic**
 
-![alt text](http://i.imgur.com/baxbLxQ.jpg "Recyclopedia Screen 1")
-
-
-When you click on a topic category, it expands:
-
-![alt text](http://i.imgur.com/p8rtR4Y.jpg "Expanded Recyclopedia Topics")
-
-
-When you click on a certain topic:
-
-![alt text](http://i.imgur.com/47KKwMP.jpg "A topic article")
+![alt text](http://i.imgur.com/4IwUWAr.png "A topic article")
 
 
 ---
 
-When you click the Mini-Game button of the main screen:
+**When you click the Mini-Game button of the main screen**
 
-![alt text](http://i.imgur.com/asy7UD8.jpg "Guess what it is!")
+![alt text](http://i.imgur.com/FJ8A7Hd.png "Guess what it is!")
 
-
-If you click on the correct answer (Biodegradable):
-
-![alt text](http://i.imgur.com/Y6OAAPP.jpg "The truth")
-
-
-Sorry for being political. Here is another example:
-
-![alt text](http://i.imgur.com/gICBpYi.jpg "Diaper")
-
-
-When you click on the correct answer (Non-biodegradable):
-
-![alt text](http://i.imgur.com/sZ1RiS3.jpg "Yay!")
-
-Yet another example:
-
-![alt text](http://i.imgur.com/ajTbpjQ.jpg "Toilet paper?")
-
-
-When you click on the wrong answer (Non-biodegradable):
-
-![alt text](http://i.imgur.com/fmBZUxz.jpg "Awww :(")
-
-
-When the player has played 5 times already, the game is now over:
-
-![alt text](http://i.imgur.com/BzLSzd0.jpg "Perfect!")
 
 ---
 
-When you click the Garbage Collection button of the main screen, it wil show the current schedule of Cebu City's garbage collection:
+**When you click the Schedule button, it will redirect to your phone's Calendar application**
 
 
-![alt text](http://i.imgur.com/2qeVXd2.jpg "Schedule and stuff")
-
-
-When you click Set Schedule, it will redirect to your phone's Calendar application:
-
-
-![alt text](http://i.imgur.com/sKsHjxO.jpg "Calendar")
+![alt text](http://i.imgur.com/Zrg3USg.png "Calendar")
 
 
 ---
@@ -116,9 +83,9 @@ We have many plans in improving this simple project:
 * Release it in the Google Play Store!
 
 ---
-#License
+# License
 
-Copyright 2016 Goldy Mariz Lunesa
+Copyright 2016 Goldy Mariz Lunesa, Alpha Marie Pacada, Cedez Marie Gulane
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -133,14 +100,14 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ---
-#Project Collaborators
+# Project Collaborators
 
 You can reach us through our emails and Facebook accounts:
 
 
-* [Gulane, Cedez Marie] (https://www.facebook.com/cedezmarie.gulane) (cggulane@up.edu.ph)
-* [Lunesa, Goldy Mariz] (https://www.facebook.com/goldy.mariz) (gclunesa@up.edu.ph)
-* [Pacada, Alpha Marie] (https://www.facebook.com/alpha.BetaT.T) (arpacada@up.edu.ph)
+* [Gulane, Cedez Marie](https://www.facebook.com/cedezmarie.gulane) (cggulane@up.edu.ph)
+* [Lunesa, Goldy Mariz](https://www.facebook.com/goldy.mariz) (gclunesa@up.edu.ph)
+* [Pacada, Alpha Marie](https://www.facebook.com/alpha.BetaT.T) (arpacada@up.edu.ph)
 
 
 Supervisor:
